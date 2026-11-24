@@ -36938,7 +36938,731 @@
   "Quota": 48,
   "Year": "2026",
   "Month": "11"
+ },
+
+
+
+  {
+  "Airport_Airline": "ACE - easyJet Europe",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ADB - Sun Express",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "AGP - Ryanair",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "AGP - easyJet Europe",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ALC - Ryanair",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "AMM - Royal Jordanian",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "AMS - KLM Royal Dutch Airlines",
+  "Quota": 45,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ARN - Eurowings",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ARN - Norwegian Air Sweden AOC",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ARN - SAS Scandinavian Airlines System",
+  "Quota": 15,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ATH - Aegean Airlines",
+  "Quota": 21,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ATH - SKY Express (Greece)",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "AUH - Condor",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "AYT - Pegasus Airlines",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "AYT - Sun Express",
+  "Quota": 12,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BCN - Ryanair",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BCN - Vueling Airlines",
+  "Quota": 27,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BCN - easyJet Europe",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BEG - Air Serbia",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BEG - Wizz Air",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BEY - Middle East Airlines AirLiban",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BEY - SUNDAIR",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BGY - Ryanair",
+  "Quota": 10,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BRS - easyJet UK",
+  "Quota": 9,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BRU - Brussels Airlines",
+  "Quota": 22,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BSL - easyJet Europe",
+  "Quota": 12,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BUD - Ryanair",
+  "Quota": 9,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "BUD - Wizz Air",
+  "Quota": 12,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "CAI - Egypt Air",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "CDG - Air France",
+  "Quota": 36,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "CDG - easyJet Europe",
+  "Quota": 18,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "CGN - Eurowings",
+  "Quota": 20,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "CPH - Norwegian Air Sweden AOC",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "CPH - SAS Scandinavian Airlines System",
+  "Quota": 28,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "CPH - easyJet Europe",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "DOH - Qatar Airways",
+  "Quota": 52,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "DUB - Aer Lingus",
+  "Quota": 12,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "DUB - Ryanair",
+  "Quota": 12,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "DUS - Eurowings",
+  "Quota": 20,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "DXB - Eurowings",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "EDI - Ryanair",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "EDI - easyJet UK",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ESB - Ajet",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "EWR - United Airlines",
+  "Quota": 15,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "FAO - Ryanair",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "FCO - Eurowings",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "FCO - Ryanair",
+  "Quota": 11,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "FCO - easyJet Europe",
+  "Quota": 15,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "FNC - easyJet Europe",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "FRA - Condor",
+  "Quota": 25,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "FRA - Lufthansa",
+  "Quota": 82,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "FUE - easyJet Europe",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "GOT - Eurowings",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "GVA - easyJet Europe",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "HEL - Eurowings",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "HEL - Finnair",
+  "Quota": 22,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "HRG - Air Cairo",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "HRG - Condor",
+  "Quota": 11,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "HRG - easyJet Europe",
+  "Quota": 9,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "IST - Turkish Airlines",
+  "Quota": 55,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "KEF - Icelandair",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "KUT - Wizz Air",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LGW - easyJet Europe",
+  "Quota": 16,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LGW - easyJet UK",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LHR - British Airways",
+  "Quota": 53,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LHR - Eurowings",
+  "Quota": 15,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LIN - easyJet Europe",
+  "Quota": 15,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LIS - Ryanair",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LIS - TAP Air Portugal",
+  "Quota": 18,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LPA - Eurowings",
+  "Quota": 9,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LPA - easyJet Europe",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LTN - easyJet UK",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "LUX - Luxair",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "MAD - IBERIA",
+  "Quota": 27,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "MAD - Ryanair",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "MAN - Ryanair",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "MAN - easyJet UK",
+  "Quota": 11,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "MUC - Lufthansa",
+  "Quota": 62,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "MXP - Ryanair",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "MXP - Wizz Air Malta",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "MXP - easyJet Europe",
+  "Quota": 9,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "NAP - easyJet Europe",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "NCE - easyJet Europe",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "OPO - Ryanair",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ORY - Transavia France",
+  "Quota": 11,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "OSL - Norwegian Air Shuttle AOC",
+  "Quota": 16,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "OTP - Ryanair",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "OTP - Wizz Air Malta",
+  "Quota": 9,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "PEK - Hainan Airlines",
+  "Quota": 9,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "PMI - Eurowings",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "PMI - Ryanair",
+  "Quota": 9,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "PMI - easyJet Europe",
+  "Quota": 9,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "RIX - Air Baltic",
+  "Quota": 10,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "RMF - easyJet Europe",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "RMO - Wizz Air Malta",
+  "Quota": 13,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "SAW - Ajet",
+  "Quota": 20,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "SAW - Pegasus Airlines",
+  "Quota": 35,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "SKP - Wizz Air",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "SOF - Ryanair",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "SOF - Wizz Air",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "STN - Ryanair",
+  "Quota": 17,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "STR - Eurowings",
+  "Quota": 24,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "SZG - Eurowings",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "TFS - Eurowings",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "TFS - Ryanair",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "TFS - easyJet Europe",
+  "Quota": 10,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "TIA - Wizz Air Malta",
+  "Quota": 10,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "TLV - Blue Bird Airways",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "TLV - EL AL - Israel Airlines",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "TLV - Israir",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "TSF - Ryanair",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "VAR - Wizz Air",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "VCE - easyJet Europe",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "VIE - Austrian Airlines",
+  "Quota": 53,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "VLC - Ryanair",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "VLC - easyJet Europe",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "VNO - Wizz Air",
+  "Quota": 4,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "WAW - LOT Polish Airlines",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ZRH - Eurowings",
+  "Quota": 17,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Airport_Airline": "ZRH - Swiss",
+  "Quota": 41,
+  "Year": "2026",
+  "Month": "12"
  }
+
 
 ]    
 
