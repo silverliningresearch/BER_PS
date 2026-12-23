@@ -72,20 +72,19 @@
           const googleMapsHandler = () => {
             console.log("Current Page Index: ", api.fn.getCurrentPageIndex() );
 
-           
-               if (api.fn.getCurrentPageIndex() === 2) { //Flight departure // Tam note: not change for BER PS 2027
+            if (api.fn.getCurrentPageIndex() === 2) { //Flight departure
               showFlightCodeSection_q3() ;
             } else {
               hideFlightCodeSection_q3();
             }
 
-            if (api.fn.getCurrentPageIndex() === 7) { //postal code // Tam note: not change for BER PS 2027
+            if (api.fn.getCurrentPageIndex() === 7) { //postal code
               showPostalCodeSection_q6();
             } else {  
               hidePostalCodeSection_q6();
             }
 
-            if (api.fn.getCurrentPageIndex() === 29) { //Flight arrival: 27==>25 // Tam note: 25 ==> 29 for BER PS 2027
+            if (api.fn.getCurrentPageIndex() === 25) { //Flight arrival: 27==>25
               showFlightCodeSection_q24() ;
             } else {
               hideFlightCodeSection_q24();
@@ -97,23 +96,23 @@
             //   hidePostalCodeSection_ADV_6_3();
             // }
             
-            if (api.fn.getCurrentPageIndex() === 45) { //postal code q27: 42==>40 // Tam note: 40 ==> 45 for BER PS 2027
+            if (api.fn.getCurrentPageIndex() === 40) { //postal code q27: 42==>40
               showPostalCodeSection_q27() ;
             } else {
               hidePostalCodeSection_q27();
             }
 
-            if (api.fn.getCurrentPageIndex() === 49) { //postal code q29: 46==>44 // Tam note: 44 ==> 49 for BER PS 2027
+            if (api.fn.getCurrentPageIndex() === 44) { //postal code q29: 46==>44
               showPostalCodeSection_q29() ;
             } else {
               hidePostalCodeSection_q29();
             }
 
             switch(api.fn.getCurrentPageIndex() ) {
-              case 44: //41==>39 // Tam note: 39 ==> 44 for BER PS 2027
+              case 39: //41==>39
                 showGoogleMaps("Q27");
                 break;
-              case 48:      //postal code q29: 45>>43 // Tam note: 43 ==> 48 for BER PS 2027
+              case 43:      //postal code q29: 45>>43
                 showGoogleMaps("Q29");
                 break;
               default:
